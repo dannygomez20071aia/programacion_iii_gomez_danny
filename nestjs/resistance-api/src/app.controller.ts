@@ -46,36 +46,4 @@ export class AppController {
      {nombre:string, apellido:string, edad: number}): any {
     return this.appService.modificarEdadPerfil(body,id);
   }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  @Get('areaTriangulo/:base')
-  getAreaTriangulo(
-    @Param('base') base: number,
-    @Query('altura') altura: number
-  ): any {
-    return {
-      area: (base * altura) / 2
-    };
-  }
 }
