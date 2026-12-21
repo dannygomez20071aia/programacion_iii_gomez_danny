@@ -7,6 +7,8 @@ import { AppService } from './app.service';
 import { UsersModule } from './users/users.module';
 import { CategoriesModule } from './categories/categories.module';
 import { PostsModule } from './posts/posts.module';
+import { EspecialidadesModule } from './especialidades/especialidades.module';
+import { DoctoresModule } from './doctores/doctores.module';
 
 @Module({
   imports: [
@@ -44,6 +46,10 @@ import { PostsModule } from './posts/posts.module';
     CategoriesModule,
 
     PostsModule,
+
+    EspecialidadesModule,
+
+    DoctoresModule,
   ],
   controllers: [AppController],
   providers: [AppService],
